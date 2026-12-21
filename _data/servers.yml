@@ -1,0 +1,3 @@
+# Change status to online or offline
+- name: CantRememberServer
+  status: online

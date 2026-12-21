@@ -1,0 +1,7 @@
+{% assign posts = site.pages | where: "dir", include.dir | sort: "date" | reverse %}
+<table>
+{% for p in posts limit: include.limit %}
+<tr><td><a href="{{ p.url }}">{{ p.title }}</a></td><td>{{ p.date | date: "%b %-d, %Y" }}</td></tr>
+{% else %}<tr><td>No posts yet.</td></tr>
+{% endfor %}
+</table>

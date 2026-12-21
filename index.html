@@ -1,0 +1,28 @@
+---
+title: Home
+---
+<h2>GitHub</h2>
+<div class="profile">
+<img src="https://github.com/{{ site.github_user }}.png" alt="My GitHub avatar">
+<div><a href="https://github.com/{{ site.github_user }}">{{ site.github_user }}</a><div id="bio"></div></div>
+</div>
+<div class="cols">
+<section><h2>Recent repositories</h2><table id="repos"><tr><td>Loading…</td></tr></table></section>
+<section><h2>Servers</h2>{% include servers.html %}</section>
+<section><h2>New projects</h2>{% include posts.html dir="/projects/" limit=4 %}</section>
+<section><h2>New wiki pages</h2>{% include posts.html dir="/wiki/" limit=4 %}</section>
+</div>
+<script>
+const api = 'https://api.github.com/users/{{ site.github_user }}';
+const get = u => fetch(u).then(r => { if (!r.ok) throw r; return r.json(); });
+get(api).then(u => bio.textContent = u.bio || '').catch(() => {});
+get(api + '/repos?sort=pushed&per_page=4').then(list => {
+  repos.textContent = list.length ? '' : 'No public repositories yet.';
+  for (const r of list) {
+    const row = repos.insertRow(), a = document.createElement('a');
+    a.href = r.html_url; a.textContent = r.name;
+    row.insertCell().append(a);
+    row.insertCell().textContent = r.description || '';
+  }
+}).catch(() => repos.textContent = 'Could not load repositories. See my GitHub profile.');
+</script>

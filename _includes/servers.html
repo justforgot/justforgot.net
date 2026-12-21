@@ -1,0 +1,6 @@
+<table>
+{% for s in site.data.servers %}
+<tr><td>{{ s.name | escape }}</td>
+{% if s.status == "online" %}<td class="up">Online</td>{% else %}<td class="down">Offline</td>{% endif %}</tr>
+{% endfor %}
+</table>
