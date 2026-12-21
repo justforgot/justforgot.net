@@ -1,2 +1,2 @@
 # justforgot.net
-A placeholder website for my domain, vibe coded
+vibe coded slop website to show shit to people and stuff idk
