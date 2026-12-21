@@ -1,5 +1,5 @@
 ---
-title: Server status
+title: Machines
 ---
 {% include servers.html %}
 
