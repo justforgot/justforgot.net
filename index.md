@@ -1,4 +1,4 @@
 ---
 title: Home
 ---
-Welcome. Grab my stuff from [Projects](projects.html), or learn how to use it in the [Wiki](wiki.html).
+Well hello there, check out my projects in [Projects](projects.html), or learn how to use them in the [Wiki](wiki.html).
