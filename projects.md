@@ -1,4 +1,4 @@
 ---
-title: Projects
+title: Services
 ---
-{% include posts.html dir="/projects/" %}
+{% include posts.html dir="/services/" %}
