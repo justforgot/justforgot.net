@@ -35,11 +35,11 @@ img{max-width:100%}
 <div class="top"><div class="in"><a href="/">{{ site.title }}</a></div></div>
 <nav><div class="in">
 <a href="/" {% if page.url == '/' %}class="on"{% endif %}>Home</a>
-<a href="/projects.html" {% if page.url contains '/projects' %}class="on"{% endif %}>Projects</a>
+<a href="/projects.html" {% if page.url contains '/projects' %}class="on"{% endif %}>Services</a>
 <a href="/status.html" {% if page.url == '/status.html' %}class="on"{% endif %}>Machines</a>
 <a href="/wiki.html" {% if page.url contains '/wiki' %}class="on"{% endif %}>Wiki</a>
 </div></nav>
-{% if page.url == '/' %}<div class="hero"><div class="in">Welcome to justforgot.net, home of my projects, guides and servers.</div></div>{% endif %}
+{% if page.url == '/' %}<div class="hero"><div class="in">Welcome to justforgot.net, where i showcase my random stuff, guides, and servers.</div></div>{% endif %}
 <main class="in">
 {% unless page.url == '/' %}<h1>{{ page.title }}</h1>{% endunless %}
 {{ content }}
