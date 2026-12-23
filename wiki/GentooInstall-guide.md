@@ -10,7 +10,7 @@ Github Link: https://github.com/justforgot/gentooinstall
 
 ---
 
-## STEP BY STEP GUIDE
+## STEP BY STEP GUIDE:
 
 First grab an ISO from the gentoo website, the preferred and tested ISO is the minimal installation cd available [here](https://www.gentoo.org/downloads/amd64/).
 
