@@ -6,6 +6,8 @@ THIS SCRIPT INSTALLS GENTOO TO ANY PARTITION MOUNTED ON /mnt/gentoo AND /mnt/gen
 
 This script uses grub and installs the dist-kernel by default.
 
+Github Link: https://github.com/justforgot/gentooinstall
+
 ---
 
 ## STEP BY STEP GUIDE
