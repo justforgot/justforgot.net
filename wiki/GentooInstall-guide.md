@@ -30,7 +30,8 @@ When the script finishes please set a password by first entering the chroot with
 
 To accelerate the installation by a lot on limited hardware edit the script to say `emerge sys-kernel/gentoo-kernel-bin` instead of `sys-kernel/gentoo-kernel`
 
-
 This script theoretically works on any linux distro with chronyd, wget, tar, arch-chroot, genfstab, and the bash shell installed.
 
 Installing gentoo using the official documentation is suggested as if you do not, you will have no idea how to manage the system after the installation.
+
+To install nvidia drivers, edit the script to say `nvidia` instead of `nouveau` on line 56 in the make.conf.
