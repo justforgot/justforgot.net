@@ -1,5 +1,5 @@
 ---
-title: CantRemember Discord Bot
+title: justremembered Discord Bot
 ---
 This is just a general use discord bot for regular stuff ya know, its kinda funny and will still use the legacy ! commands until they are removed by discord.
 
