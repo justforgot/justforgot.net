@@ -12,7 +12,7 @@ This script uses grub and installs the dist-kernel by default.
 
 First grab an ISO from the gentoo website, the preferred and tested ISO is the minimal installation cd available [here](https://www.gentoo.org/downloads/amd64/).
 
-Then follow the [Preparing the disks](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Disks) section of the gentoo handbook. Make sure you have a partition mounted to `/mnt/gentoo/efi` and `/mnt/gentoo/`.
+Then follow the [Preparing the disks](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Disks) section of the [gentoo handbook](https://wiki.gentoo.org/wiki/Handbook:Main_Page). Make sure you have a partition mounted to `/mnt/gentoo/efi` and `/mnt/gentoo/`.
 
 `/mnt/gentoo/` will be your target root partition and needs to be at least 32gb in size, while `/mnt/gentoo/efi` is your efi system partition and only needs to be 256mb in size and needs to be formatted to fat32.
 
