@@ -27,7 +27,7 @@ Prefix: `!` -- try `!help <command>` for details.
 - `!8ball <question>` - Ask the magic 8-ball
 - `!roll [NdM]` - Roll dice, e.g. 2d6, d20, or 100
 - `!flip` - Flip a coin
-- `!choose <a | b | c>` - Pick one option, split by | or ,
+- `!choose <a | b | c>` - Pick one option, split by `|` or `,`
 
 ### Moderation
 
