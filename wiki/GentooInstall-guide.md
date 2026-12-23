@@ -35,3 +35,5 @@ This script theoretically works on any linux distro with chronyd, wget, tar, arc
 Installing gentoo using the official documentation is suggested as if you do not, you will have no idea how to manage the system after the installation.
 
 To install nvidia drivers, edit the script to say `nvidia` instead of `nouveau` on line 56 in the make.conf.
+
+Another way to speed up installation or to fix the installation failing while downloading the stage file please update the stage file url with an updated version of the openrc desktop stage file from the [download page](https://www.gentoo.org/downloads/amd64/#stages).
