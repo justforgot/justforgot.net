@@ -3,7 +3,7 @@ title: CantRemember Discord Bot
 ---
 This is just a general use discord bot for regular stuff ya know, its kinda funny and will still use the legacy ! commands until they are removed by discord.
 
-To add it to your server click this link: https://discord.com/oauth2/authorize?client_id=1560720890407428146
+To add it to your server click this link: <https://discord.com/oauth2/authorize?client_id=1560720890407428146>
 
 Commands
 Prefix: ! -- try !help <command> for details.
