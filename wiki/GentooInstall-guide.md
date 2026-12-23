@@ -8,8 +8,6 @@ THIS SCRIPT INSTALLS GENTOO TO ANY PARTITION MOUNTED ON /mnt/gentoo AND /mnt/gen
 
 ## STEP BY STEP GUIDE
 
----
-
 First grab an ISO from the gentoo website, the preferred and tested ISO is the minimal installation cd available [here](https://www.gentoo.org/downloads/amd64/).
 
 Then follow the ["Preparing the disks"](https://wiki.gentoo.org/wiki/Handbook:AMD64/Installation/Disks) section of the gentoo handbook. Make sure you have a partition mounted to `/mnt/gentoo/efi` and `/mnt/gentoo/`.
@@ -27,8 +25,6 @@ When the script finishes please set a password by first entering the chroot with
 ---
 
 ## TIPS: 
-
----
 
 To accelerate the installation by a lot on limited hardware edit the script to say `emerge sys-kernel/gentoo-kernel-bin` instead of `sys-kernel/gentoo-kernel`
 
